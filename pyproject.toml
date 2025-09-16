@@ -1,0 +1,20 @@
+[project]
+name = "pypi-scout"
+version = "0.1.0"
+description = "A Python Package Index (PyPI) MCP server for package discovery and information"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp",
+    "requests",
+    "litellm",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["server", "pypi_api", "formatters", "source_fetcher"]
+
+[tool.uv]
+dev-dependencies = []
